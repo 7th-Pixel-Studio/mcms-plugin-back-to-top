@@ -1,0 +1,19 @@
+{
+  "identifier": "pixel_back_to_top",
+  "name": "Back to Top",
+  "version": "1.0.0",
+  "author": "7th Pixel Studio",
+  "description": "A floating 'back to top' button on every page, and a 'Back to top' link template.",
+  "templates": [
+    "back_to_top_link.json"
+  ],
+  "js": [
+    "back_to_top.js"
+  ],
+  "css": [
+    "back_to_top.css"
+  ],
+  "editor_js": [],
+  "editor_css": [],
+  "dependencies": []
+}
