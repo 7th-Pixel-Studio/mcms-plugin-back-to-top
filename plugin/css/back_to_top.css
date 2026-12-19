@@ -13,7 +13,7 @@
   width: 2.75rem;
   height: 2.75rem;
   border: 0;
-  border-radius: var(--radius-md, 0.5rem);
+  border-radius: var(--radius-full, 0.5rem);
   background: var(--color-accent, #2563eb);
   color: var(--color-on-accent, #ffffff);
   font: inherit;
@@ -26,6 +26,7 @@
   transition:
     opacity 200ms ease,
     transform 200ms ease;
+  box-shadow: var(--shadow-lg, 0 4px 12px #0000002e);
 }
 
 .pixel-back-to-top[data-visible="true"] {
@@ -37,4 +38,10 @@
 .pixel-back-to-top:focus-visible {
   outline: 3px solid var(--color-focus, #93c5fd);
   outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pixel-back-to-top {
+    transition: none;
+  }
 }
